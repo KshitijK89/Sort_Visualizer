@@ -1,0 +1,33 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+
+canvas {
+    border: 1px solid #999;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+#controls {
+    position: absolute;
+    top: 50px;
+    right: 367px;
+    z-index: 10; /* Ensure controls are above canvas */
+}
+
+#speed {
+    font-size: 16px;
+    padding: 5px;
+}
+
+label{
+    font-family: cursive;
+    font-size: 25px;
+}
